@@ -6,6 +6,7 @@ tags:
   - Acoustics
   - Simulation
 order: 60
+summary: "Structure-preserving reduced-order models for time-domain room acoustics — approximating wave-based impulse responses with far fewer degrees of freedom, with a 3.5× faster full-order formulation and up to a 100× speedup from reduced-order modeling."
 team: >-
   Satish Kumar Bonthu, H. Sampedro Llopis, S. Thrastarson, F. Pind, Rúnar
   Unnþórsson

@@ -32,7 +32,11 @@ description: "Active and emerging research projects at ACUTE Lab — from vibrot
       </div>
       <div class="proj-card__body">
         <div class="proj-card__desc">
-          {{ project.content }}
+          {% if project.summary and project.summary != "" %}
+          <p>{{ project.summary }}</p>
+          {% else %}
+          <p>{{ project.content | strip_html | strip_newlines | truncatewords: 48 }}</p>
+          {% endif %}
         </div>
         <aside class="proj-card__meta">
           {% if project.team and project.team != "" %}
